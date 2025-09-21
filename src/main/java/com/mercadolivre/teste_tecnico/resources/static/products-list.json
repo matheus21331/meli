@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "title": "Smartphone Samsung Galaxy S23",
+    "description": "128GB, 8GB RAM, tela AMOLED, câmera tripla.",
+    "price": 3499.90,
+    "store": "Loja Tech Online",
+    "comments": [
+      { "id": 1, "author": "João", "message": "Chegou rápido e bem embalado." },
+      { "id": 2, "author": "Maria", "message": "Ótima performance, recomendo!" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Notebook Dell Inspiron 15",
+    "description": "Intel i7, 16GB RAM, SSD 512GB.",
+    "price": 4899.00,
+    "store": "Mega Informática",
+    "comments": [
+      { "id": 1, "author": "Carlos", "message": "Perfeito para trabalho remoto." }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Fone de Ouvido Bluetooth JBL",
+    "description": "Som potente, bateria de 40 horas, conexão rápida.",
+    "price": 399.90,
+    "store": "Audio Prime",
+    "comments": []
+  },
+  {
+    "id": 4,
+    "title": "Smart TV LG 55'' 4K",
+    "description": "Painel NanoCell, HDR10+, webOS.",
+    "price": 2999.00,
+    "store": "EletroShop",
+    "comments": [
+      { "id": 1, "author": "Fernanda", "message": "Imagem incrível!" },
+      { "id": 2, "author": "Ricardo", "message": "Fácil de configurar." }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Console PlayStation 5",
+    "description": "825GB SSD, controle DualSense incluso.",
+    "price": 4499.00,
+    "store": "Game World",
+    "comments": [
+      { "id": 1, "author": "Lucas", "message": "Rodando tudo liso, top demais!" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Cafeteira Expresso Nespresso",
+    "description": "Automática, cápsulas compatíveis, 110V.",
+    "price": 699.90,
+    "store": "Cozinha & Casa",
+    "comments": [
+      { "id": 1, "author": "Paula", "message": "Agora meu café sai perfeito!" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Mouse Gamer Logitech G502",
+    "description": "RGB, 11 botões programáveis, até 25.600 DPI.",
+    "price": 349.00,
+    "store": "Pro Gamer Store",
+    "comments": [
+      { "id": 1, "author": "Eduardo", "message": "Precisão absurda nos jogos." }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Relógio Smartwatch Amazfit Bip U",
+    "description": "Monitor cardíaco, oxigenação e GPS.",
+    "price": 279.90,
+    "store": "Smart Life",
+    "comments": [
+      { "id": 1, "author": "Tatiane", "message": "Ajuda muito nos treinos." }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Ventilador Arno Turbo Force 40cm",
+    "description": "Potente, 3 velocidades, baixo ruído.",
+    "price": 199.90,
+    "store": "Casa Fácil",
+    "comments": [
+      { "id": 1, "author": "Pedro", "message": "Refrigera bem o quarto todo." }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Impressora Multifuncional Epson EcoTank L3250",
+    "description": "Tanque de tinta, Wi-Fi, impressão econômica.",
+    "price": 1199.00,
+    "store": "PrintMax",
+    "comments": [
+      { "id": 1, "author": "Renata", "message": "Economiza bastante tinta." },
+      { "id": 2, "author": "Marcos", "message": "Fácil de instalar no Wi-Fi." }
+    ]
+  }
+]
